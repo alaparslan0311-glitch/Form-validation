@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+        function validateform() {
+            var x = document.forms["myForm"]["Fname"].value;
+            if (x == "") {
+                alert("Name must be filled out.");
+                return false;
+            }
+        }
+    </script>
+</head>
+<body>
+    <form name="myForm" onsubmit="return validateform()">
+        Name: <input type="text" name="Fname">
+        <input type="submit" value="Submit">
+    </form>
+    <p id="message"></p>
+</body>
+</html>
